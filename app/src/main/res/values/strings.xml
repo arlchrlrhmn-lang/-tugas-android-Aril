@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Eatik</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!--Teks Menu Drawer-->
+    <string name="open_drawer">Open Drawer</string>
+    <string name="close_drawer">Close Drawer</string>
+    <string name="home">Home</string>
+    <string name="add_menu">Add Menu</string>
+    <string name="profile">Profile</string>
+
+    <!--Teks bottom nav-->
+    <string name="all">Semua</string>
+    <string name="eat">Makanan</string>
+    <string name="drink">Minuman</string>
+
+    <!--Teks Hal splash screen-->
+    <string name="title_splash">Eatik</string>
+    <string name="email_admin">admin@eatik.com</string>
+    <string name="desc_splash">Makanan favorit kamu ada disini</string>
+
+    <!--Teks item menu-->
+    <string name="ready">Tersedia</string>
+    <string name="name_menu">Nama Menu</string>
+    <string name="id">ID</string>
+    <string name="harga_menu">Rp 0</string>
+    <string name="not_menu">Belum ada menu</string>
+    <string name="desc_menu">Deskripsi Menu</string>
+    
+    <!--Teks hal profile-->
+    <string name="administrator">Administrator</string>
+    <string name="about_aplication">Tentang Aplikasi</string>
+    <string name="desc_app">Eatik adalah platform galeri menu masakan cerdas yang membantu Anda mengelola ketersediaan makanan dan minuman secara real-time.</string>
+    <string name="settings_akun">Pengaturan Akun</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="help">Bantuan</string>
+    <string name="out_app">Keluar Aplikasi</string>
+
+    <!--Teks add menu-->
+    <string name="tambah_data">Tambah Menu</string>
+    <string name="upload_image">Upload Gambar</string>
+    <string name="name_food">Nama Masakan</string>
+    <string name="price_menu">Harga</string>
+    <string name="category_menu">Kategori (MAKANAN/MINUMAN)</string>
+    <string name="desc_data">Deskripsi Singkat</string>
+    <string name="save_menu">Simpan Menu Baru</string>
+</resources>

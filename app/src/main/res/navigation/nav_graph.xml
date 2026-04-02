@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.eatik.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_all_menu"
+        android:name="com.example.eatik.ui.home.MenuListFragment"
+        android:label="Semua Menu" />
+
+    <fragment
+        android:id="@+id/nav_food"
+        android:name="com.example.eatik.ui.home.MenuListFragment"
+        android:label="Makanan">
+        <argument
+            android:name="CATEGORY"
+            android:defaultValue="MAKANAN"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_drink"
+        android:name="com.example.eatik.ui.home.MenuListFragment"
+        android:label="Minuman">
+        <argument
+            android:name="CATEGORY"
+            android:defaultValue="MINUMAN"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.eatik.ui.profile.ProfileFragment"
+        android:label="Profil Saya"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/addMenuFragment"
+        android:name="com.example.eatik.ui.addmenu.AddMenuFragment"
+        android:label="Tambah Menu"
+        tools:layout="@layout/fragment_add_menu" />
+
+</navigation>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+<item
+    android:id="@+id/nav_all_menu"
+    android:title="@string/all"
+    android:icon="@drawable/ic_menu_restauran"/>
+
+    <item
+        android:id="@+id/nav_food"
+        android:title="@string/eat"
+        android:icon="@drawable/ic_food"/>
+
+    <item
+        android:id="@+id/nav_drink"
+        android:title="@string/drink"
+        android:icon="@drawable/ic_drink"/>
+
+</menu>

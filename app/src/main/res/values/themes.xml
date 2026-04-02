@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Eatik" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/accent</item>
+    </style>
+
+    <style name="Theme.Eatik" parent="Base.Theme.Eatik" />
+
+    <!-- Style untuk foto profil bulat -->
+    <style name="Circle" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
